@@ -1,0 +1,20 @@
+.img{
+    max-width: 100%;
+}
+.gallery{
+    background-color: wheat;
+    padding: 50px 0;
+}
+.gallery img{
+          background-color: white;
+          padding: 5px;
+          width: 100%;
+}
+#gallery-modal .modal-img{
+    width: 100%;
+}
+.gallery-item{
+          background-color: white;
+          padding: 15px;
+          width: 100%;
+}

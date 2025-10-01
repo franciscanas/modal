@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Modal</title>
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+      <div class="gallery">
+      <div class="container">
+          <div class="row gy-4 row-cols-sm-3 row-cols-md-2">
+              <div class="col">
+                  <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+              <div class="col">
+                <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+              <div class="col">
+                <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+              <div class="col">
+                <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+              <div class="col">
+                <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+              <div class="col">
+                <img src="/img/gtr.jpeg" class="gallery-item">
+              </div>
+          </div>
+        </div>
+      </div>
+    
+
+  
+  <!-- Modal -->
+  <div class="modal fade" id="gallery-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+            <img src="/img/gtr.jpeg" class="modal-img img-fluid">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-primary">Save changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
